@@ -1,0 +1,14 @@
+{
+  "name": "fay-diagrams",
+  "owner": {
+    "name": "Dr. Fatemah AlYaqout"
+  },
+  "plugins": [
+    {
+      "name": "excalidraw-diagram",
+      "source": "./",
+      "description": "Generate hand-drawn-style Excalidraw (.excalidraw) JSON diagrams — flowcharts, biological cascades, decision trees, anatomical schematics.",
+      "version": "0.1.0"
+    }
+  ]
+}

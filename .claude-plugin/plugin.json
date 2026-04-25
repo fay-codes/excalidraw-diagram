@@ -1,0 +1,16 @@
+{
+  "name": "excalidraw-diagram",
+  "version": "0.1.0",
+  "description": "Generate Excalidraw-compatible (.excalidraw) JSON diagrams for clinical teaching — cascades, decision trees, and anatomical schematics.",
+  "author": {
+    "name": "Dr. Fatemah AlYaqout"
+  },
+  "keywords": [
+    "excalidraw",
+    "diagram",
+    "clinical",
+    "teaching",
+    "flowchart"
+  ],
+  "license": "MIT"
+}
