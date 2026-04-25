@@ -6,7 +6,7 @@
   "plugins": [
     {
       "name": "excalidraw-diagram",
-      "source": "./",
+      "source": "./plugins/excalidraw-diagram",
       "description": "Generate hand-drawn-style Excalidraw (.excalidraw) JSON diagrams — flowcharts, biological cascades, decision trees, anatomical schematics.",
       "version": "0.1.0"
     }
